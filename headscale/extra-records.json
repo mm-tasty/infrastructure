@@ -158,5 +158,10 @@
         "name": "esc.pos.vpn.mm",
         "type": "A",
         "value": "100.104.3.12"
+    },
+    {
+        "name": "burrow.vpn.mm",
+        "type": "A",
+        "value": "100.104.3.12"
     }
 ]
